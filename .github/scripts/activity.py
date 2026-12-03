@@ -91,7 +91,7 @@ def summarize(user):
             langs.setdefault(n, [0, e["node"]["color"] or "#8A8FAD"])[0] += e["size"]
     total_size = sum(v[0] for v in langs.values()) or 1
     top = sorted(langs.items(), key=lambda kv: -kv[1][0])[:5]
-    top = [(n, v[1], v[0] / total_size) for n, v in top]
+    top = [(n, v[1], v[0] / total_size) for n, v in top if v[0] / total_size >= 0.01]
     return dict(weeks=cal["weeks"], total=cal["totalContributions"], current=current, longest=longest,
                 best=best, active=active, repos=user["repositories"]["totalCount"], stars=stars,
                 followers=user["followers"]["totalCount"], langs=top)
