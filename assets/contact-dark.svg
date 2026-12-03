@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+<style>
+.plane{animation:pl 5s ease-in-out infinite}
+@keyframes pl{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(8px,-10px) rotate(-3deg)}}
+.dash{stroke-dasharray:6 8;animation:da 3s linear infinite}
+@keyframes da{to{stroke-dashoffset:-56}}
+.pulse{animation:pu 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pu{0%{transform:scale(1);opacity:.6}100%{transform:scale(2.6);opacity:0}}
+.tw{animation:tw 3.5s ease-in-out infinite}@keyframes tw{50%{opacity:.25}}
+</style>
+<defs><clipPath id="cc"><rect x=".75" y=".75" width="998.5" height="248.5" rx="16"/></clipPath><linearGradient id="cs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151A3C"/><stop offset="1" stop-color="#2A2357"/></linearGradient></defs>
+<rect x=".75" y=".75" width="998.5" height="248.5" rx="16" fill="#12162E"/>
+<g clip-path="url(#cc)">
+<rect x="640" y="0" width="360" height="250" fill="url(#cs)"/>
+<circle class="tw" style="animation-delay:0.0s" cx="690" cy="40" r="1.4" fill="#FFFFFF"/>
+<circle class="tw" style="animation-delay:0.5s" cx="760" cy="70" r="1" fill="#FFFFFF"/>
+<circle class="tw" style="animation-delay:1.0s" cx="930" cy="36" r="1.6" fill="#FFFFFF"/>
+<circle class="tw" style="animation-delay:1.5s" cx="968" cy="120" r="1" fill="#FFFFFF"/>
+<circle class="tw" style="animation-delay:2.0s" cx="712" cy="150" r="1.1" fill="#FFFFFF"/>
+<circle class="tw" style="animation-delay:2.5s" cx="880" cy="92" r="0.9" fill="#FFFFFF"/>
+<circle class="tw" style="animation-delay:3.0s" cx="820" cy="28" r="1.2" fill="#FFFFFF"/>
+<circle cx="720" cy="62" r="20" fill="#FF9E6B"/><circle cx="727" cy="56" r="20" fill="#151A3C" opacity=".55"/>
+<path d="M640 200 C 720 182, 800 196, 870 186 S 960 172, 1000 178 L1000 250 L640 250Z" fill="#2B2961"/>
+<path d="M640 226 C 740 212, 840 224, 1000 210 L1000 250 L640 250Z" fill="#1F1D4A"/>
+<path class="dash" d="M650 190 C 700 170, 720 120, 760 130 S 800 180, 840 140 S 860 100, 880 104" fill="none" stroke="#FFB45C" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+<g transform="translate(880 102)"><g class="plane"><path d="M0 0 L 58 -26 L 30 14Z" fill="#F2F1FF" stroke="#B9C0FF" stroke-width="1"/><path d="M30 14 L 58 -26 L 24 4Z" fill="#B9C0FF"/><path d="M24 4 L 22 20 L 30 14Z" fill="#B9C0FF" opacity=".8"/></g></g>
+</g>
+<rect x=".75" y=".75" width="998.5" height="248.5" rx="16" fill="none" stroke="#252A4A" stroke-width="1.5"/>
+<text x="40" y="58" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="2" fill="#FFB45C">SAY HELLO</text>
+<text x="38" y="106" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1" fill="#F2F1FF">fadhilmauludii@gmail.com</text>
+<text x="40" y="140" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" fill="#A3A7C7">Best for collaborations, project ideas, and hackathon teams.</text>
+<rect x="40" y="168" width="206" height="34" rx="17" fill="#1B2040" stroke="#2C3260"/><circle class="pulse" cx="60" cy="185" r="5" fill="#3DDC97"/><circle cx="60" cy="185" r="5" fill="#3DDC97"/><text x="74" y="190" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#F2F1FF">Open for collaboration</text>
+<rect x="256" y="168" width="252" height="34" rx="17" fill="#1B2040" stroke="#2C3260"/><path d="M276 178 a6 6 0 0 1 12 0 c0 5 -6 11 -6 11 s-6 -6 -6 -11z" fill="none" stroke="#A3A7C7" stroke-width="1.6"/><circle cx="282" cy="178" r="1.8" fill="#A3A7C7"/><text x="298" y="190" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A3A7C7">Surabaya, Indonesia · UTC+7</text>
+</svg>

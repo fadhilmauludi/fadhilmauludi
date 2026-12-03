@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64">
+<text x="0" y="40" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#FFB45C">04</text>
+<text x="38" y="41" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-.4" fill="#F2F1FF">Activity</text>
+<line x1="170.8" y1="32" x2="1000" y2="32" stroke="#252A4A" stroke-width="1.5"/>
+<circle cx="996" cy="32" r="4" fill="#FFB45C"/>
+</svg>

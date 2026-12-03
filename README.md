@@ -1,63 +1,92 @@
-<div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Fadhil Mauludi"/>
-</div>
+<img src="./assets/hero.svg" width="100%" alt="Fadhil Mauludi, frontend developer from Indonesia"/>
 
 <br/>
 
-<img src="./assets/h-about.svg" height="40" alt="About"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.svg"/>
+  <img src="./assets/h-about-light.svg" width="100%" alt="About"/>
+</picture>
 
-Hi, I'm Fadhil. I build websites and the interfaces people click on, and I'm currently studying Information Systems at ITS Surabaya.
+I'm a software engineer and Information Systems student at ITS Surabaya. I move between design, frontend, backend, data, and games depending on what a project needs. Whatever the layer, I care most about how it ends up feeling for the person using it, so I usually start in Figma before writing any code.
 
-Most of my time goes into React and TypeScript, usually after sketching things out in Figma first. Outside of web stuff I like making small games in Unity and joining hackathons with friends.
+Lately I've been drawn to projects where design meets data, like taking two decades of satellite fire records and making them readable for the people who need to act on them.
 
-<br/>
+**Right now**
 
-<img src="./assets/h-projects.svg" height="40" alt="Projects"/>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://artemis-one-delta.vercel.app/">Artemis</a></h3>
-      <p>What my team built for NASA Space Apps Challenge. We placed top 3 in Surabaya and got a global nomination. Still working on it.</p>
-      <a href="https://artemis-one-delta.vercel.app/">Open the site →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fadhilmauludi/Blurprint">Blurprint</a></h3>
-      <p>A side project I'm looking for collaborators on. If it sounds interesting, feel free to reach out.</p>
-      <a href="https://github.com/fadhilmauludi/Blurprint">See the repo →</a>
-    </td>
-  </tr>
-</table>
-
-Everything else I've made is on [fadhilmauludi596.workers.dev](https://www.fadhilmauludi596.workers.dev/).
+- Building **Artemis**, an early-warning fire calendar for Indonesia (Global Nominee, NASA Space Apps Challenge)
+- Shipping **Blurprint** for Reddit's Game of the Day hackathon
+- Making small games in Unity on the side
 
 <br/>
 
-<img src="./assets/h-tools.svg" height="40" alt="Tools"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-featured-work-dark.svg"/>
+  <img src="./assets/h-featured-work-light.svg" width="100%" alt="Featured work"/>
+</picture>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,nodejs,figma,python,java&theme=dark&perline=9" alt="main tools"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,gcp,docker,unity,cs,cpp,pytorch&theme=dark&perline=9" alt="other tools"/>
+<p align="center">
+  <a href="https://artemis-one-delta.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-artemis-dark.svg"/>
+      <img src="./assets/card-artemis-light.svg" width="49%" alt="Artemis: fire calendar and early-warning system for Indonesia"/>
+    </picture>
+  </a>
+  <a href="https://github.com/fadhilmauludi/Blurprint">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-blurprint-dark.svg"/>
+      <img src="./assets/card-blurprint-light.svg" width="49%" alt="Blurprint: a daily drawing game on Reddit"/>
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  The rest of my projects live at <a href="https://www.fadhilmauludi596.workers.dev/"><b>fadhilmauludi596.workers.dev</b></a>
 </p>
 
 <br/>
 
-<img src="./assets/h-activity.svg" height="40" alt="Activity"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg"/>
+  <img src="./assets/h-stack-light.svg" width="100%" alt="Stack"/>
+</picture>
 
-<p>
-  <img src="https://streak-stats.demolab.com?user=fadhilmauludi&hide_border=true&background=0b0820&ring=6c2bd9&fire=ff4d8d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=ffd84d&dates=9d8cff&stroke=2a1a5e" alt="GitHub streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"/>
+  <img src="./assets/stack-light.svg" width="100%" alt="Frontend: React, TypeScript, JavaScript, HTML, CSS, Figma. Backend and data: Node.js, Python, Java, PostgreSQL, MySQL, Firebase. Cloud and tooling: Docker, Google Cloud, Vercel, Cloudflare Workers. Games and ML: Unity, C#, C++, PyTorch."/>
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-activity-dark.svg"/>
+  <img src="./assets/h-activity-light.svg" width="100%" alt="Activity"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fadhilmauludi/fadhilmauludi/output/activity-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/fadhilmauludi/fadhilmauludi/output/activity-light.svg" width="100%" alt="GitHub activity: contributions, streaks, contribution calendar and most used languages"/>
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-contact-dark.svg"/>
+  <img src="./assets/h-contact-light.svg" width="100%" alt="Contact"/>
+</picture>
+
+<a href="mailto:fadhilmauludii@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg"/>
+    <img src="./assets/contact-light.svg" width="100%" alt="Email fadhilmauludii@gmail.com. Open for collaboration. Surabaya, Indonesia, UTC+7."/>
+  </picture>
+</a>
+
+<p align="center">
+  <a href="mailto:fadhilmauludii@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"/><img src="./assets/btn-email-light.svg" width="19%" alt="Email"/></picture></a>
+  <a href="https://linkedin.com/in/fadhilmauludi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"/><img src="./assets/btn-linkedin-light.svg" width="19%" alt="LinkedIn"/></picture></a>
+  <a href="https://instagram.com/fadhilmauludi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg"/><img src="./assets/btn-instagram-light.svg" width="19%" alt="Instagram"/></picture></a>
+  <a href="https://www.youtube.com/c/fadhilmauludi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-youtube-dark.svg"/><img src="./assets/btn-youtube-light.svg" width="19%" alt="YouTube"/></picture></a>
+  <a href="https://www.hackerrank.com/fadhilmauludi596"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-hackerrank-dark.svg"/><img src="./assets/btn-hackerrank-light.svg" width="19%" alt="HackerRank"/></picture></a>
 </p>
 
-<br/>
-
-<img src="./assets/h-contact.svg" height="40" alt="Contact"/>
-
-Email is the fastest way to reach me: **fadhilmauludii@gmail.com**
-
-<p>
-  <a href="https://linkedin.com/in/fadhilmauludi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/fadhilmauludi"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://www.youtube.com/c/fadhilmauludi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://www.hackerrank.com/fadhilmauludi596"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
-</p>
+<img src="./assets/footer.svg" width="100%" alt=""/>

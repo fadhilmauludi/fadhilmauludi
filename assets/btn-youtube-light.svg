@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="52" viewBox="0 0 188 52">
+<rect x=".75" y=".75" width="186.5" height="50.5" rx="12" fill="#FFFFFF" stroke="#E4E6F0" stroke-width="1.5"/>
+<g transform="translate(18 15)"><rect x="0" y="3" width="24" height="17" rx="5" fill="#FF0033"/><path d="M10 7.5 L16 11.5 L10 15.5Z" fill="#fff"/></g>
+<text x="52" y="31" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#14162B">YouTube</text>
+<path d="M158 22 L166 22 L166 30 M166 22 L156 32" fill="none" stroke="#8A8FAD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

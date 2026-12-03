@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs><linearGradient id="fs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171A45" stop-opacity="0"/><stop offset="1" stop-color="#2A2357"/></linearGradient></defs>
+<rect width="1200" height="150" fill="url(#fs)"/>
+<path d="M0 90 C 200 70, 380 92, 560 80 S 900 60, 1200 78 L1200 150 L0 150Z" fill="#2B2961"/>
+<path d="M0 118 C 220 104, 420 116, 640 108 S 1000 98, 1200 106 L1200 150 L0 150Z" fill="#1A1940"/>
+<text x="600" y="138" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#8D93C9">THANKS FOR STOPPING BY</text>
+</svg>
