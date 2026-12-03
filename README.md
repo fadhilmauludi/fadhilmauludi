@@ -1,121 +1,63 @@
 <div align="center">
-
-<img src="./assets/banner.svg" width="100%" alt="Fadhil Mauludi — pixel banner"/>
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=LOADING+PLAYER+1...+%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91;I+build+interfaces+that+feel+good+to+click;currently+exploring+space+with+ARTEMIS+%F0%9F%9A%80;insert+coin+to+collab+%F0%9F%AA%99" alt="typing"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=fadhilmauludi&label=PLAYERS%20VISITED&color=6c2bd9&style=for-the-badge" alt="visitors"/>
-<img src="https://img.shields.io/badge/HP-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91-ff4d8d?style=for-the-badge" alt="hp"/>
-<img src="https://img.shields.io/badge/XP-SEMESTER%203-ffd84d?style=for-the-badge&labelColor=1a0f3d" alt="xp"/>
-
+  <img src="./assets/banner.svg" width="100%" alt="Fadhil Mauludi"/>
 </div>
 
 <br/>
 
-<img src="./assets/h-profile.svg" height="44" alt="PLAYER PROFILE"/>
+<img src="./assets/h-about.svg" height="40" alt="About"/>
 
-Halo! I'm **Fadhil** 👋 — a frontend dev from Indonesia 🇮🇩 who loves turning ideas into clean, fun-to-click interfaces. I like building things at the intersection of **design, code, and a little bit of space** 🌌
+Hi, I'm Fadhil. I build websites and the interfaces people click on, and I'm currently studying Information Systems at ITS Surabaya.
 
-```diff
-+ PLAYER  : Fadhil Mauludi
-+ CLASS   : Frontend Developer  ·  Game Maker
-+ GUILD   : Information Systems @ ITS Surabaya
-+ SPECIAL : turning Figma frames into real, working UIs
-- WEAKNESS: "one more feature before I sleep"
-```
+Most of my time goes into React and TypeScript, usually after sketching things out in Figma first. Outside of web stuff I like making small games in Unity and joining hackathons with friends.
 
-<img src="./assets/h-quests.svg" height="44" alt="CURRENT QUESTS"/>
+<br/>
+
+<img src="./assets/h-projects.svg" height="40" alt="Projects"/>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚀 [ARTEMIS](https://artemis-one-delta.vercel.app/)
-`MAIN QUEST` · `IN PROGRESS`
-
-Space-themed project built for the **NASA Space Apps Challenge**.
-🏆 **Top 3 Local Surabaya** · 🌍 **Global Nominee**
-
-<a href="https://artemis-one-delta.vercel.app/"><img src="https://img.shields.io/badge/▶_PLAY_DEMO-00d4ff?style=for-the-badge&labelColor=0b0820"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 [Blurprint](https://github.com/fadhilmauludi/Blurprint)
-`CO-OP QUEST` · `LOOKING FOR PARTY`
-
-Open for collaborators — if you like building cool stuff, let's team up!
-
-<a href="https://github.com/fadhilmauludi/Blurprint"><img src="https://img.shields.io/badge/⚔_JOIN_PARTY-ff4d8d?style=for-the-badge&labelColor=0b0820"/></a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-🗺️ **World map of all my projects →** [fadhilmauludi596.workers.dev](https://www.fadhilmauludi596.workers.dev/)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://artemis-one-delta.vercel.app/">Artemis</a></h3>
+      <p>What my team built for NASA Space Apps Challenge. We placed top 3 in Surabaya and got a global nomination. Still working on it.</p>
+      <a href="https://artemis-one-delta.vercel.app/">Open the site →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/fadhilmauludi/Blurprint">Blurprint</a></h3>
+      <p>A side project I'm looking for collaborators on. If it sounds interesting, feel free to reach out.</p>
+      <a href="https://github.com/fadhilmauludi/Blurprint">See the repo →</a>
+    </td>
+  </tr>
 </table>
 
-<img src="./assets/h-inventory.svg" height="44" alt="INVENTORY"/>
+Everything else I've made is on [fadhilmauludi596.workers.dev](https://www.fadhilmauludi596.workers.dev/).
 
-<div align="center">
+<br/>
 
-| Slot | Items |
-|:---:|:---|
-| ⚔️ **Main weapon** | <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,nodejs,figma&theme=dark&perline=7" /> |
-| 🛡️ **Armor** | <img src="https://skillicons.dev/icons?i=python,java,mysql,postgres,firebase,gcp,docker&theme=dark&perline=7" /> |
-| 🎲 **Side gear** | <img src="https://skillicons.dev/icons?i=unity,cs,cpp,pytorch&theme=dark" /> |
+<img src="./assets/h-tools.svg" height="40" alt="Tools"/>
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,nodejs,figma,python,java&theme=dark&perline=9" alt="main tools"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,gcp,docker,unity,cs,cpp,pytorch&theme=dark&perline=9" alt="other tools"/>
+</p>
 
-<img src="./assets/h-stats.svg" height="44" alt="PLAYER STATS"/>
+<br/>
 
-<div align="center">
+<img src="./assets/h-activity.svg" height="40" alt="Activity"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fadhilmauludi&show_icons=true&hide_border=true&bg_color=0b0820&title_color=00d4ff&icon_color=ff4d8d&text_color=e6e6ff&ring_color=6c2bd9&rank_icon=github&count_private=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=fadhilmauludi&layout=compact&hide_border=true&bg_color=0b0820&title_color=00d4ff&text_color=e6e6ff" alt="top languages"/>
+<p>
+  <img src="https://streak-stats.demolab.com?user=fadhilmauludi&hide_border=true&background=0b0820&ring=6c2bd9&fire=ff4d8d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=ffd84d&dates=9d8cff&stroke=2a1a5e" alt="GitHub streak"/>
+</p>
 
-<img src="https://streak-stats.demolab.com?user=fadhilmauludi&hide_border=true&background=0b0820&ring=6c2bd9&fire=ff4d8d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=ffd84d&dates=9d8cff&stroke=2a1a5e" alt="streak"/>
+<br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fadhilmauludi/fadhilmauludi/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fadhilmauludi/fadhilmauludi/output/snake-light.svg"/>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/fadhilmauludi/fadhilmauludi/output/snake-dark.svg" width="100%"/>
-</picture>
+<img src="./assets/h-contact.svg" height="40" alt="Contact"/>
 
-</div>
+Email is the fastest way to reach me: **fadhilmauludii@gmail.com**
 
-<img src="./assets/h-achievements.svg" height="44" alt="ACHIEVEMENTS"/>
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=fadhilmauludi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" alt="trophies"/></a>
-
-🏆 **NASA Space Apps Challenge** — Top 3 Local Surabaya & Global Nominee with **ARTEMIS**
-
-</div>
-
-<img src="./assets/h-connect.svg" height="44" alt="SAVE POINTS"/>
-
-<div align="center">
-
-<a href="https://linkedin.com/in/fadhilmauludi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://instagram.com/fadhilmauludi"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://www.youtube.com/c/fadhilmauludi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-<a href="https://www.hackerrank.com/fadhilmauludi596"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
-<a href="mailto:fadhilmauludii@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<br/><br/>
-
-```
-╔════════════════════════════════════════╗
-║  ✦  THANKS FOR VISITING, PLAYER 2!  ✦  ║
-║                                        ║
-║        CONTINUE?   ▶ YES    NO         ║
-╚════════════════════════════════════════╝
-```
-
-</div>
+<p>
+  <a href="https://linkedin.com/in/fadhilmauludi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/fadhilmauludi"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.youtube.com/c/fadhilmauludi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.hackerrank.com/fadhilmauludi596"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
+</p>
