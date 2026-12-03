@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+<style>
+.p{animation:p 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes p{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.9);opacity:.25}}
+.drift{animation:dr 6s ease-in-out infinite}
+.flow{animation:fw 1.6s linear infinite}
+@keyframes fw{to{stroke-dashoffset:-22}}
+@keyframes dr{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+</style>
+<defs><clipPath id="top"><path d="M16 0 H584 A16 16 0 0 1 600 16 V190 H0 V16 A16 16 0 0 1 16 0Z"/></clipPath><filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B1235"/><stop offset="1" stop-color="#3A1A33"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14224A"/><stop offset="1" stop-color="#23305E"/></linearGradient><linearGradient id="gc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1E26"/><stop offset="1" stop-color="#11303A"/></linearGradient><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1C1433"/><stop offset="1" stop-color="#2E1E44"/></linearGradient></defs>
+<rect x=".75" y=".75" width="598.5" height="398.5" rx="16" fill="#12162E" stroke="#252A4A" stroke-width="1.5"/>
+<g clip-path="url(#top)">
+<rect width="600" height="190" fill="url(#gd)"/>
+<path d="M110 52 C 205.0 52, 205.0 98, 300 98" fill="none" stroke="#9AA6FF" stroke-width="2" stroke-dasharray="5 6" opacity=".7" class="flow"/>
+<path d="M110 144 C 205.0 144, 205.0 98, 300 98" fill="none" stroke="#FF7A45" stroke-width="2" stroke-dasharray="5 6" opacity=".7" class="flow"/>
+<path d="M490 52 C 395.0 52, 395.0 98, 300 98" fill="none" stroke="#3DDC97" stroke-width="2" stroke-dasharray="5 6" opacity=".7" class="flow"/>
+<path d="M490 144 C 395.0 144, 395.0 98, 300 98" fill="none" stroke="#FFB45C" stroke-width="2" stroke-dasharray="5 6" opacity=".7" class="flow"/>
+<rect x="56" y="36" width="108" height="32" rx="9" fill="#1A1630" stroke="#9AA6FF" stroke-opacity=".55"/><circle cx="71" cy="52" r="4" fill="#9AA6FF"/><text x="82" y="56.5" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#E9E6FF">Warehouse</text>
+<rect x="68" y="128" width="83" height="32" rx="9" fill="#1A1630" stroke="#FF7A45" stroke-opacity=".55"/><circle cx="83" cy="144" r="4" fill="#FF7A45"/><text x="94" y="148.5" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#E9E6FF">Shopee</text>
+<rect x="436" y="36" width="108" height="32" rx="9" fill="#1A1630" stroke="#3DDC97" stroke-opacity=".55"/><circle cx="451" cy="52" r="4" fill="#3DDC97"/><text x="462" y="56.5" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#E9E6FF">Tokopedia</text>
+<rect x="448" y="128" width="83" height="32" rx="9" fill="#1A1630" stroke="#FFB45C" stroke-opacity=".55"/><circle cx="463" cy="144" r="4" fill="#FFB45C"/><text x="474" y="148.5" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#E9E6FF">Maklon</text>
+<circle cx="300" cy="98" r="52" fill="#FFB45C" opacity=".08"/><rect x="242" y="58" width="116" height="80" rx="16" fill="#221B3D" stroke="#FFB45C" stroke-opacity=".7" stroke-width="1.5"/><text x="300" y="82" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.5" fill="#C9B8E8">STOCK · M</text><text x="300" y="116" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">128</text><text x="300" y="131" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#3DDC97">IN SYNC</text>
+</g>
+<line x1="0" y1="190" x2="600" y2="190" stroke="#252A4A" stroke-width="1.5"/>
+<text x="28" y="224" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="1.2" fill="#FFB45C">COURSE PROJECT · BECKYCOO</text>
+<rect x="495" y="210" width="77" height="20" rx="10" fill="none" stroke="#FFB45C" stroke-opacity=".6"/><text x="534" y="223.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1" fill="#FFB45C">PROTOTYPE</text>
+<text x="27" y="264" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-.6" fill="#F2F1FF">Fluxora</text>
+<text x="28" y="296" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A3A7C7">Stock and order system for a clothing brand: one stock</text>
+<text x="28" y="321" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#A3A7C7">count per size, shared by the warehouse and marketplaces.</text>
+<rect x="28" y="350" width="102" height="26" rx="13" fill="#1B2040" stroke="#2C3260"/><circle cx="42" cy="363" r="4" fill="#9AA6FF"/><text x="52" y="367.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A3A7C7">Inventory</text>
+<rect x="137.5" y="350" width="154" height="26" rx="13" fill="#1B2040" stroke="#2C3260"/><circle cx="151.5" cy="363" r="4" fill="#FF7A45"/><text x="161.5" y="367.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A3A7C7">Order management</text>
+<rect x="299.5" y="350" width="116" height="26" rx="13" fill="#1B2040" stroke="#2C3260"/><circle cx="313.5" cy="363" r="4" fill="#3DDC97"/><text x="323.5" y="367.5" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A3A7C7">Cash ledger</text>
+<text x="572" y="368" text-anchor="end" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#7C8CFF">Open prototype →</text>
+</svg>

@@ -15,6 +15,7 @@ Lately I've been drawn to projects where design meets data, like taking two deca
 
 - Building **Artemis**, an early-warning fire calendar for Indonesia (Global Nominee, NASA Space Apps Challenge)
 - Shipping **Blurprint** for Reddit's Game of the Day hackathon
+- Growing **FM Analytics**, my own market terminal for charts, risk, and macro
 - Making small games in Unity on the side
 
 <br/>
@@ -35,6 +36,21 @@ Lately I've been drawn to projects where design meets data, like taking two deca
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-blurprint-dark.svg"/>
       <img src="./assets/card-blurprint-light.svg" width="49%" alt="Blurprint: a daily drawing game on Reddit"/>
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://fmanalytics-terminal.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fm-dark.svg"/>
+      <img src="./assets/card-fm-light.svg" width="49%" alt="FM Analytics: a multi-asset market terminal"/>
+    </picture>
+  </a>
+  <a href="https://fluxora-beckycoo.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fluxora-dark.svg"/>
+      <img src="./assets/card-fluxora-light.svg" width="49%" alt="Fluxora: stock and order system for a clothing brand"/>
     </picture>
   </a>
 </p>
